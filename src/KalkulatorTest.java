@@ -23,7 +23,7 @@ class KalkulatorTest {
     }
     @Test
     public void testZamianaZDziesietnegoJezeliNaSystemDwojkowy() {
-        Assertions.assertEquals("1011", Kalkulator.zamianaZSystemuDziesietnego(23, 2));
+        Assertions.assertEquals("10111", Kalkulator.zamianaZSystemuDziesietnego(23, 2));
     }
     @Test
     public void testZamianaZDziesietnegoJezeliNaSystemSzestnastkowy() {
